@@ -6,6 +6,6 @@
 
 ## How to submit it?
 
-Create a new issue with "[New project] <foo>" as title and insert the link and a short description of it.
+Create a new issue with "[New project] -project name-" as title and insert the link and a short description of it.
 
 
